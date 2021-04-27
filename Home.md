@@ -4,15 +4,15 @@
 Killcount is an interactive presentation of movie character kill counts.
 A hero character is featured in the mini-game and is constantly bombarded by bandits.
 
-As the hero's kill count increases, the page presents movie characters which have equal kill counts
+As the hero's kill count increases, the page presents movie characters that have equal kill counts
 to the hero's current total.
 
 ## Features
 
-** Killcount will have the following features:**
+**Killcount will have the following features:**
 
-* Interactive game where hero can attack incoming bandits by pressing a single button (kill)
-* Kill count total is displayed in the page, along with featured movie character per count.
+* Interactive game where a hero can attack incoming bandits by pressing a single button (kill)
+* Kill count total is displayed on the page, along with featured movie character per count.
 * About Developer page
 * A production README
 
@@ -42,7 +42,7 @@ Day 1 - Lay The Groundwork for everything, get Canvas set up, Get assets ready.
 
 Day 2 - Finish Functioning Game
 
-* Program game logic and insert art assets into app.
+* Program game logic and insert art assets into the app.
 
 Day 3 - Finish fetch and display of characters
 
